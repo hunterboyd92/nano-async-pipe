@@ -1,0 +1,18 @@
+{
+    "name": "@hunterboyd92/nano-async-pipe",
+    "version": "1.5.7",
+    "description": "Typed, zero-dependency TypeScript helper library for async pipe (df2e29).",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "test": "node --test dist/**/*.test.js"
+    },
+    "keywords": [
+        "async-pipe",
+        "typescript",
+        "prod"
+    ],
+    "author": "hunterboyd92",
+    "license": "MIT"
+}
