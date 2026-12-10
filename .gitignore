@@ -1,0 +1,6 @@
+# hunterboyd92 local ignores (df2e29)
+node_modules/
+dist/
+*.tsbuildinfo
+.env.local
+coverage/
